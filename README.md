@@ -1,5 +1,18 @@
 # Temporal Equilibrium MeanFlow
 
+<p align="center">
+  <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Tu_Temporal_Equilibrium_MeanFlow_Bridging_the_Scale_Gap_for_One-Step_Generation_CVPR_2026_paper.pdf"><img src="https://img.shields.io/badge/Paper-CVPR_2026-1d4e89" alt="Paper"></a>
+  <a href="https://yuanpengtu.github.io/temf/"><img src="https://img.shields.io/badge/Project_Page-blue" alt="Project Page"></a>
+  <img src="https://img.shields.io/badge/CVPR_2026-Highlight-e67e22" alt="CVPR 2026 Highlight">
+</p>
+
+**Yuanpeng Tu, Yunpeng Chen, Xinyu Zhang, Chao Liao, Hengshuang Zhao**
+
+## Updates
+* [2026.4] 🔥 TEMF is selected as a **Highlight** at CVPR 2026.
+* [2026.2] 🔥 TEMF is accepted by **CVPR 2026**. [Paper](https://openaccess.thecvf.com/content/CVPR2026/papers/Tu_Temporal_Equilibrium_MeanFlow_Bridging_the_Scale_Gap_for_One-Step_Generation_CVPR_2026_paper.pdf) · [Project page](https://yuanpengtu.github.io/temf/)
+
+
 PyTorch implementation of **Temporal Equilibrium MeanFlow (TEMF)**, built on top of the AlphaFlow codebase.
 
 <p align="center">
@@ -329,9 +342,10 @@ torchrun --standalone --nproc-per-node=8 scripts/evaluate.py \
 If you use this repository, please cite the TEMF paper and the AlphaFlow codebase it builds on.
 
 ```bibtex
-@misc{tu2026temf,
+@inproceedings{tu2026temf,
   title={Temporal Equilibrium MeanFlow: Bridging the Scale Gap for One-Step Generation},
-  author={Yuanpeng Tu and Yunpeng Chen and Xinyu Zhang and Chao Liao and Hengshuang Zhao},
+  author={Tu, Yuanpeng and Chen, Yunpeng and Zhang, Xinyu and Liao, Chao and Zhao, Hengshuang},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
   year={2026}
 }
 ```
